@@ -1,16 +1,16 @@
 {
   "files": {
     "main.css": "/inventory-app/static/css/main.1dbc4332.css",
-    "main.js": "/inventory-app/static/js/main.5e6ba50f.js",
+    "main.js": "/inventory-app/static/js/main.544cc0b5.js",
     "static/js/453.f3fe2dc6.chunk.js": "/inventory-app/static/js/453.f3fe2dc6.chunk.js",
-    "static/media/pretture_data.xlsx": "/inventory-app/static/media/pretture_data.0557f6e902e38f4f6365.xlsx",
+    "static/media/pretture_data.xlsx": "/inventory-app/static/media/pretture_data.25681720605836b2193f.xlsx",
     "index.html": "/inventory-app/index.html",
     "main.1dbc4332.css.map": "/inventory-app/static/css/main.1dbc4332.css.map",
-    "main.5e6ba50f.js.map": "/inventory-app/static/js/main.5e6ba50f.js.map",
+    "main.544cc0b5.js.map": "/inventory-app/static/js/main.544cc0b5.js.map",
     "453.f3fe2dc6.chunk.js.map": "/inventory-app/static/js/453.f3fe2dc6.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.1dbc4332.css",
-    "static/js/main.5e6ba50f.js"
+    "static/js/main.544cc0b5.js"
   ]
 }
