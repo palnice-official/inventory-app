@@ -1,23 +1,23 @@
-import logo from './logo.svg';
+import InventoryTracker from './inventoryTracker';
 import './App.css';
+
+// Mocking window.storage since it's used in inventoryTracker.jsx
+if (!window.storage) {
+  window.storage = {
+    get: async (key) => {
+      const val = localStorage.getItem(key);
+      return val ? { value: val } : null;
+    },
+    set: async (key, value) => {
+      localStorage.setItem(key, value);
+    }
+  };
+}
 
 function App() {
   return (
     <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+      <InventoryTracker />
     </div>
   );
 }
